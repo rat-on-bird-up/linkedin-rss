@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T16:09:12.789559+00:00",
-  "run_url": "https://github.com/rat-on-bird-up/linkedin-rss/actions/runs/47671219299",
+  "generated_at": "2026-12-13T22:36:17.139993+00:00",
+  "run_url": "https://github.com/rat-on-bird-up/linkedin-rss/actions/runs/49173403839",
   "sources": [
     {
       "slug": "linkedin-bradhaft",
@@ -11,8 +11,8 @@
       "added_last_run": 6,
       "evicted_last_run": 6,
       "fetched_last_run": 25,
-      "last_success": "2026-12-06T16:09:07.956039+00:00",
-      "last_attempt": "2026-12-06T16:09:12.789570+00:00",
+      "last_success": "2026-12-13T22:36:11.299179+00:00",
+      "last_attempt": "2026-12-13T22:36:17.140002+00:00",
       "error": ""
     }
   ]
